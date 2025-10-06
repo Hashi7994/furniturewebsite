@@ -1,0 +1,181 @@
+* {
+    margin: 0;
+    padding: 0;
+   font-family: "Playfair Display", serif;
+}
+
+#main {
+    background-image: url('./image/WhatsApp\ Image\ 2025-06-05\ at\ 9.05.17\ AM.jpeg');
+    /* height: 120vh; */
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+}
+
+#logo {
+    height: 120px;
+}
+
+:root {
+    --x: rgb(88, 2, 2);
+}
+
+#navbutton {
+    background-color: var(--x);
+    color: white;
+
+}
+
+#navbutton:hover {
+    border-color: var(--x);
+    color: var(--x);
+    background-color: white;
+}
+
+li i {
+    color: rgb(154, 154, 154);
+}
+
+
+li i:hover {
+    color: rgb(200, 199, 199);
+}
+
+#welcome {
+    padding-top: 22%;
+    padding-left: 5%;
+}
+
+#welcome h4 {
+    font-size: 30px;
+}
+
+#welcome h1 {
+    font-size: 100px;
+}
+
+#welcome button {
+    border-color: white;
+    color: white;
+}
+
+#welcome button:hover {
+    background-color: var(--x);
+    border-color: var(--x);
+
+    color: white;
+
+}
+
+@media(max-width:992px) {
+    #main {
+        background-position: bottom;
+    }
+
+    #welcome h4 {
+        font-size: 20px;
+    }
+
+    #welcome h1 {
+        font-size: 50px;
+    }
+}
+
+#backg {
+    background-color: rgba(0, 0, 0, 0.23);
+    width: 100%;
+}
+
+#work {
+    padding-top: 10%;
+    background-image: url('https://img.freepik.com/premium-photo/white-marble-texture-background_36078-241.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+#viewbtn {
+    border: 1px solid var(--x);
+    color: var(--x);
+}
+
+#viewbtn:hover {
+    color: white;
+    background-color: var(--x);
+}
+
+#about {
+    background-color: rgba(217, 217, 217, 0.988);
+    padding: 10% 0%;
+}
+
+
+#about h1 {
+    color: var(--x);
+}
+
+#hr {
+    background-color: var(--x);
+    width: 20%;
+    height: 0.3rem;
+}
+
+#about p {
+    text-align: justify;
+}
+
+#aboutImg {
+    border: 7px solid var(--x);
+    width: 100%;
+    height: 490px;
+    padding-top: 4%;
+    padding-left: 4%;
+}
+
+.prodiv1 {
+    height: 825px;
+    width: 100%;
+    position: relative;
+
+}
+
+.prodiv1 img {
+    position: absolute;
+    height: 100%;
+    width: 100%;
+
+}
+
+.caption{
+    height: 10%;
+    width: 55%;
+    position: absolute;
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    bottom: 0px;
+}
+
+.prodiv2 {
+    position: relative;
+    height: 400px;
+    width: 100%;
+}
+
+.prodiv2 img {
+    position: absolute;
+    height: 100%;
+    width: 100%;
+}
+
+#viewAll{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+footer{
+    background-color: rgb(60, 56, 56);
+}
